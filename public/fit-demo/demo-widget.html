@@ -172,6 +172,13 @@
         "Converse": ["Chuck Taylor", "One Star"],
         "GnL": ["Example reference shoe"]
       };
+      // Every sample model shares one illustrative chart (the widget's default
+      // EU/US/UK rows), so picking a model opens a size list, not "Sizes not found".
+      const demoChart = [
+        ["38", "7", "5"], ["39", "8", "5.5"], ["40", "9", "6"],
+        ["41", "10", "7"], ["42", "11", "7.5"], ["43", "12", "8.5"],
+        ["44", "13", "9"], ["45", "14", "10"], ["46", "15", "11"]
+      ].map(([eu, us, uk]) => ({ eu, us, uk }));
       // The brand search returns {name, slug, logo_url} rows, as the real
       // endpoint does. A brand without a logo has logo_url: null.
       const brandLogos = {
@@ -297,7 +304,7 @@
           );
           const search = String(payload.search || "").toLowerCase();
           return json((brands[selected] || []).filter((model) => model.toLowerCase().includes(search))
-            .map((label) => ({ label, rows: [] })));
+            .map((label) => ({ label, rows: demoChart })));
         }
         if (endpoint === "/fit/v1/recommendation") {
           const payload = JSON.parse(init.body || "{}");
