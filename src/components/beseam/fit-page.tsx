@@ -5,6 +5,7 @@ import { BarChart3, Check, Languages, Zap } from "lucide-react";
 import { BookReviewCta } from "@/components/beseam/book-review-cta";
 import FaqGrid from "@/components/beseam/faq-grid";
 import FitDashboard from "@/components/beseam/fit-dashboard";
+import FitCatalogCoverage from "@/components/beseam/fit-catalog-coverage";
 import FitWidgetDemo from "@/components/beseam/fit-widget-demo";
 import Halftone from "@/components/beseam/halftone";
 import Logo from "@/components/beseam/logo";
@@ -123,6 +124,7 @@ export default function FitPage({ locale = "en" }: { locale?: Locale }) {
               {fit.intro}
             </p>
             <div className="mt-9">{demo("fit_hero")}</div>
+            <FitCatalogCoverage locale={locale} />
           </Reveal>
 
           <Reveal delay={0.08}>
