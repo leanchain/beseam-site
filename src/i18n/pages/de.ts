@@ -18,11 +18,11 @@ export const pagesDe: PageCopy = {
   pricing: {
     metaTitle: "Preise | Beseam",
     metaDescription:
-      "Einfache Pläne für KI-Suchoptimierung nach Grösse Ihres Katalogs. Starten Sie mit 14 Tagen gratis und wählen Sie dann den passenden Plan.",
+      "Einfache Pläne für KI-Suchoptimierung nach Grösse Ihres Katalogs. Wählen Sie den Plan, der zu Ihrem Shop passt.",
     jsonLdName: "Beseam Preise",
     title: "Einfache Preise, die mit Ihrem Katalog wachsen",
     intro:
-      "Jeder Plan umfasst alle sechs KI-Assistenten und beginnt mit einer 14-tägigen kostenlosen Testphase. Wählen Sie einen Plan nach der Grösse Ihres Katalogs, und wechseln Sie, wann immer Sie möchten.",
+      "Jeder Plan umfasst alle sechs KI-Assistenten. Wählen Sie einen Plan nach der Grösse Ihres Katalogs, und wechseln Sie, wann immer Sie möchten.",
     billingPeriod: "Abrechnungszeitraum",
     monthly: "Monatlich",
     annual: "Jährlich",
@@ -32,7 +32,7 @@ export const pagesDe: PageCopy = {
     billedAnnually: (amount: string) =>
       `Jährliche Abrechnung: ${amount} pro Jahr, exkl. MwSt.`,
     billedMonthly: "Monatliche Abrechnung, exkl. MwSt.",
-    startTrial: "Kostenlos testen",
+    getStarted: "Jetzt starten",
     everythingIn: (name: string) => `Alles aus ${name}, plus:`,
     enterpriseTitle: "Enterprise",
     enterpriseBody:

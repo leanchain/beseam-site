@@ -18,11 +18,11 @@ export const pagesNl: PageCopy = {
   pricing: {
     metaTitle: "Prijzen | Beseam",
     metaDescription:
-      "Eenvoudige abonnementen voor AI-zoekoptimalisatie, op basis van je catalogus. Begin met 14 dagen gratis en kies daarna het abonnement dat past.",
+      "Eenvoudige abonnementen voor AI-zoekoptimalisatie, op basis van je catalogus. Kies het abonnement dat bij je webshop past.",
     jsonLdName: "Beseam prijzen",
     title: "Eenvoudige prijzen die meegroeien met je catalogus",
     intro:
-      "Elk abonnement bevat alle zes AI-assistenten en begint met een gratis proefperiode van 14 dagen. Kies een abonnement op basis van de grootte van je catalogus, en wissel wanneer je wilt.",
+      "Elk abonnement bevat alle zes AI-assistenten. Kies een abonnement op basis van de grootte van je catalogus, en wissel wanneer je wilt.",
     billingPeriod: "Factuurperiode",
     monthly: "Maandelijks",
     annual: "Jaarlijks",
@@ -32,7 +32,7 @@ export const pagesNl: PageCopy = {
     billedAnnually: (amount: string) =>
       `Jaarlijks gefactureerd: ${amount} per jaar, excl. btw`,
     billedMonthly: "Maandelijks gefactureerd, excl. btw",
-    startTrial: "Start gratis proefperiode",
+    getStarted: "Aan de slag",
     everythingIn: (name: string) => `Alles uit ${name}, plus:`,
     enterpriseTitle: "Enterprise",
     enterpriseBody:

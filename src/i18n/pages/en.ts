@@ -23,11 +23,11 @@ export const pagesEn = {
   pricing: {
     metaTitle: "Pricing | Beseam",
     metaDescription:
-      "Simple plans for AI search optimisation, based on the size of your catalogue. Start with a 14-day free trial, then pick the plan that fits your webshop.",
+      "Simple plans for AI search optimisation, based on the size of your catalogue. Pick the plan that fits your webshop.",
     jsonLdName: "Beseam pricing",
     title: "Simple pricing that grows with your catalogue",
     intro:
-      "Every plan includes all six AI assistants and starts with a 14-day free trial. Pick a plan by the size of your catalogue, and change it whenever you need.",
+      "Every plan includes all six AI assistants. Pick a plan by the size of your catalogue, and change it whenever you need.",
     billingPeriod: "Billing period",
     monthly: "Monthly",
     annual: "Annual",
@@ -37,7 +37,7 @@ export const pagesEn = {
     billedAnnually: (amount: string) =>
       `Billed annually: ${amount} per year, excl. VAT`,
     billedMonthly: "Billed monthly, excl. VAT",
-    startTrial: "Start free trial",
+    getStarted: "Get started",
     everythingIn: (name: string) => `Everything in ${name}, plus:`,
     enterpriseTitle: "Enterprise",
     enterpriseBody:

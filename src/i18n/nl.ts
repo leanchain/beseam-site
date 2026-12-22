@@ -1384,7 +1384,7 @@ export const nl: Dictionary = {
       pricing: {
         question: "Wat kost Beseam?",
         answer:
-          "Je kunt Beseam gratis starten en de eerste resultaten voor je webshop zien voordat je een plan kiest.",
+          "De prijs hangt af van de grootte van je catalogus. Je kunt een gratis webshopscan doen voordat je een abonnement kiest.",
       },
     },
   },
@@ -2242,7 +2242,7 @@ export const nl: Dictionary = {
       body: "Laat dezelfde shoppervragen doorlopen, maak van de sterkste inzichten voorbereide wijzigingen, keur goed wat klanten te zien krijgen en controleer het bewijs opnieuw na elke wijziging.",
       review:
         "Of breng je webshop naar een review van twintig minuten, en we gebruiken één echt inzicht om te laten zien wat Beseam vond, wat het zou veranderen en wat het daarna opnieuw controleert.",
-      start: "Gratis starten met mijn webshop",
+      start: "Starten met mijn webshop",
       book: "Plan een webshopreview van 20 minuten",
     },
   },

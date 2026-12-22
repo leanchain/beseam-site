@@ -1497,7 +1497,7 @@ const enDictionary = {
       pricing: {
         question: "How much does Beseam cost?",
         answer:
-          "You can start with Beseam for free and see the first results for your webshop before you choose a plan.",
+          "The price depends on the size of your catalogue. You can run a free store scan before you choose a plan.",
       },
     },
   },
@@ -2370,7 +2370,7 @@ const enDictionary = {
       body: "Keep the same shopper questions running, turn the strongest findings into prepared changes, approve what reaches customers, and recheck the evidence after each change.",
       review:
         "Or bring your store to a twenty-minute review, and we will use one real finding to show what Beseam found, what it would change, and what it checks again afterward.",
-      start: "Start free with my store",
+      start: "Start with my store",
       book: "Book a 20-minute store review",
     },
   },

@@ -109,7 +109,7 @@ export default function PricingPlans({ locale = "en" }: { locale?: Locale }) {
                     : "border border-black/15 bg-white text-ink-deep transition-colors hover:border-black/40"
                 }`}
               >
-                {t.startTrial}
+                {t.getStarted}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </TrackedLink>
               <div className="mt-7 border-t border-black/8 pt-6">

@@ -151,11 +151,6 @@ const EN: PricingCopy = {
   ],
   faqs: [
     {
-      question: "Can I try Beseam for free?",
-      answer:
-        "Yes. Every plan starts with a 14-day free trial, so you can see the first results for your webshop before you pay anything.",
-    },
-    {
       question: "What counts as a product?",
       answer:
         "Each product in your Shopify catalogue counts once, whatever the number of sizes or colours. Variants are always included.",
@@ -293,11 +288,6 @@ const DE: PricingCopy = {
   ],
   faqs: [
     {
-      question: "Kann ich Beseam kostenlos testen?",
-      answer:
-        "Ja. Jeder Plan beginnt mit einer 14-tägigen kostenlosen Testphase. So sehen Sie die ersten Ergebnisse für Ihren Shop, bevor Sie etwas bezahlen.",
-    },
-    {
       question: "Was zählt als Produkt?",
       answer:
         "Jedes Produkt in Ihrem Shopify-Katalog zählt einmal, unabhängig von der Anzahl Grössen oder Farben. Varianten sind immer inbegriffen.",
@@ -434,11 +424,6 @@ const NL: PricingCopy = {
     },
   ],
   faqs: [
-    {
-      question: "Kan ik Beseam gratis proberen?",
-      answer:
-        "Ja. Elk abonnement begint met een gratis proefperiode van 14 dagen, zodat je de eerste resultaten voor je webshop ziet voordat je iets betaalt.",
-    },
     {
       question: "Wat telt als product?",
       answer:

@@ -1410,7 +1410,7 @@ export const de: Dictionary = {
       pricing: {
         question: "Was kostet Beseam?",
         answer:
-          "Sie können Beseam kostenlos starten und die ersten Ergebnisse für Ihren Onlineshop sehen, bevor Sie einen Plan wählen.",
+          "Der Preis richtet sich nach der Grösse Ihres Katalogs. Bevor Sie einen Plan wählen, können Sie einen kostenlosen Shop-Scan machen.",
       },
     },
   },
@@ -2290,7 +2290,7 @@ export const de: Dictionary = {
       body: "Lassen Sie dieselben Kundenfragen weiterlaufen, machen Sie aus den stärksten Befunden vorbereitete Änderungen, geben Sie kundenseitige Änderungen frei und prüfen Sie die Belege danach erneut.",
       review:
         "Oder bringen Sie Ihren Shop in eine zwanzigminütige Durchsprache: An einem echten Befund zeigen wir, was Beseam gefunden hat, was es ändern würde und was es danach erneut prüft.",
-      start: "Kostenlos mit meinem Shop starten",
+      start: "Mit meinem Shop starten",
       book: "20-minütige Shop-Durchsprache buchen",
     },
   },
